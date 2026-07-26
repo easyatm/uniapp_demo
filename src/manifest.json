@@ -1,0 +1,21 @@
+{
+  "name": "UniApp 界面演示",
+  "appid": "__UNI__TASKDEMO",
+  "description": "支持微信小程序与 H5 的 UniApp 响应式界面示例",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "darkmode": true,
+    "themeLocation": "theme.json"
+  },
+  "mp-weixin": {
+    "appid": "wxfe18c5ec2c773be7",
+    "darkmode": true,
+    "themeLocation": "theme.json",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  }
+}
